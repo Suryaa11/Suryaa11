@@ -43,7 +43,7 @@
 
 ### 📊 LeetCode Stats
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Vidhyaa_Sagar_Anbarasan?ext=contest&theme=dark)](https://leetcode.com/u/Surya112003/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Surya112003?ext=contest&theme=dark)](https://leetcode.com/u/Surya112003/)
 
 > 📘 Practicing DSA daily on [LeetCode](https://leetcode.com/u/Surya112003/) to improve problem-solving skills.
 
