@@ -26,7 +26,7 @@
 <img src="https://img.icons8.com/color/48/html-5.png" height="35"/> 
 <img src="https://img.icons8.com/color/48/css3.png" height="35"/> 
 <img src="https://img.icons8.com/color/48/javascript.png" height="35"/> 
-<img src="https://img.icons8.com/color/48/000000/java.png" height="35"/>
+![Java Icon](<img src="https://img.icons8.com/color/48/000000/java.png" height="35"/>)
 <img src="https://img.icons8.com/color/48/python.png" height="35"/>  
 <img src="https://img.icons8.com/color/48/mysql-logo.png" height="35"/>
 <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" height="35"/>
