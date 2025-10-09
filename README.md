@@ -55,6 +55,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-k-133325230/)[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ksurya112003@gmail.com)
 
 ---
-[![VidhyaaSagar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=VidhyaaSagar&bg_color=000000&color=ffffff&line=51f565&point=ffffff&area=true&hide_border=true)](https://github.com/VidhyaaSagar/github-readme-activity-graph)
 
  Consistency beats talent when talent doesn’t work hard. 
